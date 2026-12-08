@@ -118,11 +118,13 @@
 
         <!-- Desktop CTA & Mobile Menu Toggle -->
         <div class="flex items-center gap-3">
-          <button 
-            onclick="openRegModal()" 
-            class="bg-sky-600 hover:bg-sky-700 text-white font-semibold text-sm px-4 py-2.5 rounded-xl shadow-sm hover:shadow transition-all cursor-pointer">
+          <a 
+            href="https://docs.google.com/forms/d/e/1FAIpQLSejbfRGcJ5_nNchXbc3BKJSPNuo5lp4KF91BWMa1KvQbhEYyg/viewform?usp=publish-editor" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="bg-sky-600 hover:bg-sky-700 text-white font-semibold text-sm px-4 py-2.5 rounded-xl shadow-sm hover:shadow transition-all">
             Register Free
-          </button>
+          </a>
           <button 
             id="mobile-menu-btn" 
             aria-label="Toggle Menu"
@@ -214,14 +216,16 @@
 
         <!-- Primary Action Buttons -->
         <div class="flex flex-wrap items-center gap-4">
-          <button 
-            onclick="openRegModal()" 
-            class="inline-flex items-center justify-center gap-2 bg-sky-500 hover:bg-sky-400 text-navy-950 font-bold text-sm sm:text-base px-6 py-3.5 rounded-xl shadow-lg shadow-sky-500/25 transition-all cursor-pointer">
+          <a 
+            href="https://docs.google.com/forms/d/e/1FAIpQLSejbfRGcJ5_nNchXbc3BKJSPNuo5lp4KF91BWMa1KvQbhEYyg/viewform?usp=publish-editor" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 bg-sky-500 hover:bg-sky-400 text-navy-950 font-bold text-sm sm:text-base px-6 py-3.5 rounded-xl shadow-lg shadow-sky-500/25 transition-all">
             <span>Register for Free (Closes Dec 22)</span>
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6" />
             </svg>
-          </button>
+          </a>
 
           <a 
             href="#venue" 
@@ -651,7 +655,7 @@
               <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
               </svg>
-              <span><strong>Free Registration (No Fee):</strong> Participation is completely free for all selected attendees. Please select your <strong>Veg / Non-Veg</strong> food preference while registering.</span>
+              <span><strong>Free Registration (No Fee):</strong> Participation is completely free for all selected attendees. Please select your <strong>Veg / Non-Veg</strong> meal preference and travel status on the Google Form.</span>
             </li>
             <li class="flex items-start gap-3">
               <svg class="w-5 h-5 text-sky-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -673,14 +677,16 @@
             </li>
           </ul>
 
-          <button 
-            onclick="openRegModal()" 
-            class="inline-flex items-center gap-2 bg-navy-900 hover:bg-sky-600 text-white font-bold text-sm sm:text-base px-6 py-3.5 rounded-xl shadow-sm transition-colors cursor-pointer">
-            <span>Open Free Registration Form</span>
+          <a 
+            href="https://docs.google.com/forms/d/e/1FAIpQLSejbfRGcJ5_nNchXbc3BKJSPNuo5lp4KF91BWMa1KvQbhEYyg/viewform?usp=publish-editor" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 bg-navy-900 hover:bg-sky-600 text-white font-bold text-sm sm:text-base px-6 py-3.5 rounded-xl shadow-sm transition-colors">
+            <span>Open Google Registration Form</span>
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
             </svg>
-          </button>
+          </a>
         </div>
 
         <!-- Right Important Dates Card -->
@@ -842,9 +848,9 @@
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
         <p>© 2026–2027 Department of Electrical Engineering, IIT Bombay. All rights reserved.</p>
         <div class="flex items-center gap-4">
-          <button onclick="openAdminModal()" class="text-slate-500 hover:text-sky-400 underline cursor-pointer">
-            Organizer Export (CSV/Excel)
-          </button>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSejbfRGcJ5_nNchXbc3BKJSPNuo5lp4KF91BWMa1KvQbhEYyg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-sky-400 underline">
+            Registration Form
+          </a>
           <span class="font-mono text-slate-500">sparcneuro27.in</span>
         </div>
       </div>
@@ -852,157 +858,7 @@
   </footer>
 
   <!-- ===================================================================== -->
-  <!-- FREE REGISTRATION MODAL (WITH VEG/NON-VEG & DEC 22 CUTOFF)            -->
-  <!-- ===================================================================== -->
-  <div id="reg-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/75 backdrop-blur-xs p-4">
-    <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative max-h-[90vh] overflow-y-auto">
-      <button 
-        onclick="closeRegModal()" 
-        aria-label="Close Modal"
-        class="absolute top-5 right-5 p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-100 cursor-pointer">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-        </svg>
-      </button>
-
-      <!-- CLOSED STATE (SHOWN AUTOMATICALLY AFTER DEC 22, 2026) -->
-      <div id="reg-closed-container" class="hidden text-center py-6">
-        <div class="w-14 h-14 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center mx-auto mb-4">
-          <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-          </svg>
-        </div>
-        <h3 class="font-display font-extrabold text-xl text-slate-900">Registration Closed</h3>
-        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-          The registration window closed on <strong>December 22, 2026</strong>. For urgent queries, please call our helpline (12:00 PM – 6:00 PM) at <strong>7205259962 / 9080674402</strong> or email <a href="mailto:sparcneuromorphic27@gmail.com" class="text-sky-700 font-semibold underline">sparcneuromorphic27@gmail.com</a>.
-        </p>
-        <button onclick="closeRegModal()" class="mt-6 px-5 py-2.5 rounded-xl bg-navy-900 text-white font-semibold text-xs cursor-pointer">
-          Close
-        </button>
-      </div>
-
-      <!-- STEP 1: FREE REGISTRATION FORM -->
-      <div id="reg-form-container">
-        <div class="flex items-center gap-2">
-          <span class="text-xs font-bold uppercase tracking-wider text-sky-600">Closes Dec 22, 2026</span>
-          <span class="text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 px-2 py-0.5 rounded-md">Free Registration</span>
-        </div>
-        <h3 class="font-display font-extrabold text-xl sm:text-2xl text-slate-900 mt-1">Workshop Registration</h3>
-        <p class="text-xs sm:text-sm text-slate-500 mt-1 mb-5">
-          Register below for free. Your details are sent directly to <strong class="text-slate-700">sparcneuromorphic27@gmail.com</strong>.
-        </p>
-
-        <form id="workshop-reg-form" onsubmit="handleRegistration(event)" class="space-y-4">
-          <div>
-            <label class="block text-xs font-semibold text-slate-700 mb-1">Full Name *</label>
-            <input id="reg-name" name="name" type="text" required placeholder="e.g., Dr. Ananya Sharma" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500" />
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-            <div>
-              <label class="block text-xs font-semibold text-slate-700 mb-1">Designation / Role *</label>
-              <select id="reg-role" name="role" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-sky-500">
-                <option value="">Select role...</option>
-                <option value="Faculty Member">Faculty Member</option>
-                <option value="Postdoctoral Researcher">Postdoctoral Researcher</option>
-                <option value="PhD Scholar">PhD Scholar</option>
-                <option value="M.Tech / M.S. Student">M.Tech / M.S. Student</option>
-                <option value="B.Tech Student">B.Tech Student</option>
-                <option value="Industry / R&D Lab">Industry / R&amp;D Lab</option>
-              </select>
-            </div>
-            <div>
-              <label class="block text-xs font-semibold text-slate-700 mb-1">Phone Number *</label>
-              <input id="reg-phone" name="phone" type="tel" required placeholder="+91 98765 43210" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500" />
-            </div>
-          </div>
-
-          <div>
-            <label class="block text-xs font-semibold text-slate-700 mb-1">Institute / Organization *</label>
-            <input id="reg-institute" name="institute" type="text" required placeholder="e.g., IIT Bombay / NIT Trichy / IISc Bangalore" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500" />
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-            <div>
-              <label class="block text-xs font-semibold text-slate-700 mb-1">Official Email Address *</label>
-              <input id="reg-email" name="email" type="email" required placeholder="name@institute.ac.in" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500" />
-            </div>
-            <div>
-              <label class="block text-xs font-semibold text-slate-700 mb-1">Food Preference *</label>
-              <select id="reg-food" name="food" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-sky-500">
-                <option value="">Select preference...</option>
-                <option value="Veg">Veg</option>
-                <option value="Non-Veg">Non-Veg</option>
-              </select>
-            </div>
-          </div>
-
-          <button id="reg-submit-btn" type="submit" class="w-full bg-sky-600 hover:bg-sky-700 text-white font-bold text-sm py-3.5 rounded-xl shadow-sm transition-colors cursor-pointer">
-            Submit Free Registration
-          </button>
-        </form>
-      </div>
-
-      <!-- STEP 2: CONFIRMATION SCREEN -->
-      <div id="reg-success-container" class="hidden text-center py-4">
-        <div class="w-14 h-14 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto mb-3">
-          <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-          </svg>
-        </div>
-        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full">
-          Registration Submitted
-        </span>
-        <h4 class="font-display font-extrabold text-xl text-slate-900 mt-3">Thank You for Registering!</h4>
-        <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
-          Dear <strong id="confirm-participant-name" class="text-slate-900">Participant</strong>, your registration (Food Preference: <strong id="confirm-food-pref" class="text-slate-900">Veg</strong>) has been recorded and forwarded to <strong class="text-sky-700">sparcneuromorphic27@gmail.com</strong>.
-        </p>
-        <p class="text-xs text-slate-500 mt-3">
-          For queries (12:00 PM – 6:00 PM), call <strong>7205259962 / 9080674402</strong>.
-        </p>
-
-        <div class="mt-6 flex flex-wrap justify-center gap-3">
-          <button onclick="downloadCalendarICS()" class="px-4 py-2.5 rounded-xl bg-sky-50 text-sky-700 font-semibold text-xs border border-sky-200 hover:bg-sky-100 cursor-pointer">
-            Download Calendar (.ics)
-          </button>
-          <button onclick="closeRegModal()" class="px-5 py-2.5 rounded-xl bg-navy-900 text-white font-semibold text-xs hover:bg-slate-800 cursor-pointer">
-            Done
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ===================================================================== -->
-  <!-- ORGANIZER EXPORT MODAL (EXCEL / CSV DOWNLOAD)                         -->
-  <!-- ===================================================================== -->
-  <div id="admin-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/75 backdrop-blur-xs p-4">
-    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200 relative">
-      <button onclick="closeAdminModal()" class="absolute top-4 right-4 p-2 rounded-xl text-slate-400 hover:text-slate-700 cursor-pointer">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
-      </button>
-      <span class="text-xs font-bold uppercase tracking-wider text-sky-600">Organizer Utility</span>
-      <h3 class="font-display font-extrabold text-xl text-slate-900 mt-1">Export Registered Members</h3>
-      <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-        Every registration is emailed individually to <strong>sparcneuromorphic27@gmail.com</strong> in real time. You can also export the locally cached participant list below as an Excel-ready <strong>.csv</strong> file for mailing after <strong>December 22, 2026</strong>.
-      </p>
-      <div class="mt-4 p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between text-xs">
-        <span class="font-medium text-slate-600">Cached Registrations on This Browser:</span>
-        <span id="cached-reg-count" class="font-extrabold text-slate-900 text-sm">0</span>
-      </div>
-      <div class="mt-5 flex flex-col gap-2.5">
-        <button onclick="exportRegistrationsCSV()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs py-3 rounded-xl cursor-pointer">
-          Download Excel / CSV List (.csv)
-        </button>
-        <a href="mailto:sparcneuromorphic27@gmail.com?subject=SPARC%20Workshop%20Registered%20Members%20List" class="w-full text-center bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-xs py-2.5 rounded-xl">
-          Compose Email to sparcneuromorphic27@gmail.com
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- ===================================================================== -->
-  <!-- JAVASCRIPT: CANVAS ANIMATION, REGISTRATION, CSV EXPORT & CALENDAR     -->
+  <!-- JAVASCRIPT: MOBILE MENU, NEURAL CANVAS ANIMATION & CALENDAR DOWNLOAD  -->
   <!-- ===================================================================== -->
   <script>
     // 1. Mobile Navigation Toggle
@@ -1015,143 +871,7 @@
       link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
     });
 
-    // 2. Registration Modal & Dec 22, 2026 Deadline Enforcement
-    const regModal = document.getElementById('reg-modal');
-    const formContainer = document.getElementById('reg-form-container');
-    const successContainer = document.getElementById('reg-success-container');
-    const closedContainer = document.getElementById('reg-closed-container');
-
-    function isRegistrationClosed() {
-      // Closes after December 22, 2026 23:59:59 IST
-      const cutoff = new Date('2026-12-22T23:59:59+05:30');
-      return new Date() > cutoff;
-    }
-
-    function openRegModal() {
-      formContainer.classList.add('hidden');
-      successContainer.classList.add('hidden');
-      closedContainer.classList.add('hidden');
-
-      if (isRegistrationClosed()) {
-        closedContainer.classList.remove('hidden');
-      } else {
-        formContainer.classList.remove('hidden');
-      }
-      regModal.classList.remove('hidden');
-      regModal.classList.add('flex');
-    }
-
-    function closeRegModal() {
-      regModal.classList.add('hidden');
-      regModal.classList.remove('flex');
-    }
-
-    async function handleRegistration(e) {
-      e.preventDefault();
-      if (isRegistrationClosed()) {
-        openRegModal();
-        return;
-      }
-
-      const submitBtn = document.getElementById('reg-submit-btn');
-      const name = document.getElementById('reg-name').value.trim();
-      const role = document.getElementById('reg-role').value;
-      const phone = document.getElementById('reg-phone').value.trim();
-      const institute = document.getElementById('reg-institute').value.trim();
-      const email = document.getElementById('reg-email').value.trim();
-      const food = document.getElementById('reg-food').value;
-      const timestamp = new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' });
-
-      submitBtn.disabled = true;
-      submitBtn.textContent = 'Submitting Registration...';
-
-      // Save entry to localStorage for Organizer CSV/Excel export
-      const existing = JSON.parse(localStorage.getItem('sparc_neuro27_registrations') || '[]');
-      existing.push({ timestamp, name, role, phone, institute, email, food });
-      localStorage.setItem('sparc_neuro27_registrations', JSON.stringify(existing));
-
-      // Forward registration to sparcneuromorphic27@gmail.com
-      try {
-        await fetch('https://formsubmit.co/ajax/sparcneuromorphic27@gmail.com', {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'Accept': 'application/json'
-          },
-          body: JSON.stringify({
-            _subject: `New Free Workshop Registration: ${name} (${institute})`,
-            Timestamp_IST: timestamp,
-            Full_Name: name,
-            Designation: role,
-            Phone: phone,
-            Institute: institute,
-            Email: email,
-            Food_Preference: food,
-            Registration_Fee: 'Free (INR 0)'
-          })
-        });
-      } catch (err) {
-        console.warn('Email endpoint notice:', err);
-      }
-
-      document.getElementById('confirm-participant-name').textContent = name;
-      document.getElementById('confirm-food-pref').textContent = food;
-      formContainer.classList.add('hidden');
-      successContainer.classList.remove('hidden');
-      submitBtn.disabled = false;
-      submitBtn.textContent = 'Submit Free Registration';
-      document.getElementById('workshop-reg-form').reset();
-    }
-
-    regModal.addEventListener('click', (e) => {
-      if (e.target === regModal) closeRegModal();
-    });
-
-    // 3. Organizer CSV / Excel Export Utility (Shortcut: Ctrl+Shift+E or Footer Link)
-    const adminModal = document.getElementById('admin-modal');
-    function openAdminModal() {
-      const list = JSON.parse(localStorage.getItem('sparc_neuro27_registrations') || '[]');
-      document.getElementById('cached-reg-count').textContent = list.length;
-      adminModal.classList.remove('hidden');
-      adminModal.classList.add('flex');
-    }
-    function closeAdminModal() {
-      adminModal.classList.add('hidden');
-      adminModal.classList.remove('flex');
-    }
-    document.addEventListener('keydown', (e) => {
-      if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === 'e') {
-        openAdminModal();
-      }
-    });
-
-    function exportRegistrationsCSV() {
-      const list = JSON.parse(localStorage.getItem('sparc_neuro27_registrations') || '[]');
-      const headers = ['S.No', 'Timestamp (IST)', 'Full Name', 'Designation', 'Phone', 'Institute', 'Email', 'Food Preference'];
-      const rows = list.map((item, idx) => [
-        idx + 1,
-        `"${(item.timestamp || '').replace(/"/g, '""')}"`,
-        `"${(item.name || '').replace(/"/g, '""')}"`,
-        `"${(item.role || '').replace(/"/g, '""')}"`,
-        `"${(item.phone || '').replace(/"/g, '""')}"`,
-        `"${(item.institute || '').replace(/"/g, '""')}"`,
-        `"${(item.email || '').replace(/"/g, '""')}"`,
-        `"${(item.food || '').replace(/"/g, '""')}"`
-      ].join(','));
-
-      const csvString = [headers.join(','), ...rows].join('\r\n');
-      const blob = new Blob([csvString], { type: 'text/csv;charset=utf-8;' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = 'SPARC_Workshop_Registered_Members_2027.csv';
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-    }
-
-    // 4. Generate & Download .ics Calendar Invite for Jan 11–12, 2027
+    // 2. Generate & Download .ics Calendar Invite for Jan 11–12, 2027
     function downloadCalendarICS() {
       const icsContent = [
         'BEGIN:VCALENDAR',
@@ -1180,7 +900,7 @@
       URL.revokeObjectURL(url);
     }
 
-    // 5. Subtle Neural Synapse Canvas Animation in Hero
+    // 3. Subtle Neural Synapse Canvas Animation in Hero
     window.addEventListener('load', () => {
       const canvas = document.getElementById('neuralCanvas');
       if (!canvas) return;
